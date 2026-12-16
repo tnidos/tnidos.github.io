@@ -2,6 +2,7 @@
 <html lang="fr">
 <head>
   <meta charset="utf-8">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('tn-theme')||'sunset'}catch(e){document.documentElement.dataset.theme='sunset'}</script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0a0614">
   <meta name="description" content="SAÉ Latice : le jeu de société Latice programmé en Java et JavaFX par Roman Caro, Oscar Cypryk et Théo Nidos, au semestre 2 du BUT Informatique.">
@@ -17,7 +18,7 @@
       --night: #0a0614; --panel: #130b25; --panel-2: #1b1033;
       --ink: #f2ecff; --muted: #aa9ccb; --line: #2e1f52;
       --pink: #ff2bd6; --cyan: #22f0ff; --violet: #8b5cff; --volt: #f3ff3d; --green: #3dff9e;
-      --tone: #22f0ff; /* couleur de la compétence C1 */
+      --tone: var(--c1); /* couleur de la compétence C1 */
       --display: "Chakra Petch", "Bahnschrift", system-ui, sans-serif;
       --body: "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", sans-serif;
       --page: min(1040px, calc(100% - 48px));
@@ -207,6 +208,8 @@
       .shot { cursor: default; }
     }
   </style>
+  <link rel="stylesheet" href="theme.css">
+  <script src="theme.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#contenu">Aller au contenu</a>

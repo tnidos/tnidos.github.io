@@ -2,6 +2,7 @@
 <html lang="fr">
 <head>
   <meta charset="utf-8">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('tn-theme')||'sunset'}catch(e){document.documentElement.dataset.theme='sunset'}</script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0a0614">
   <meta name="description" content="SAÉ S1.04 : analyse du fichier vgsales.csv, conception d’une base relationnelle sous SQL Server et graphiques SQLPad.">
@@ -226,11 +227,13 @@
     @media (max-width: 900px) { .gallery, .quad { grid-template-columns: 1fr !important; } .two-col { grid-template-columns: minmax(0, 1fr); } .bars li { grid-template-columns: 110px minmax(0, 1fr) 64px; } }
     @media (max-width: 640px) { .lb-close { right: 0; top: -54px; } }
 
-    :root { --tone: #3dff9e; }
+    :root { --tone: var(--c4); }
     .hero-logo { border-color: var(--tone); box-shadow: inset 0 0 40px color-mix(in srgb, var(--tone) 30%, transparent); background: radial-gradient(circle at 50% 45%, color-mix(in srgb, var(--tone) 22%, var(--panel-2)), var(--panel-2) 70%); }
     .hero-logo svg { width: 56%; height: 56%; color: var(--tone); filter: drop-shadow(0 0 10px var(--tone)); }
     .project-hero h1 { text-shadow: 0 0 6px #fff, 0 0 20px var(--tone), 0 0 50px var(--tone); }
   </style>
+  <link rel="stylesheet" href="theme.css">
+  <script src="theme.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#contenu">Aller au contenu</a>
@@ -251,7 +254,7 @@
             <p class="lede">À partir d’un fichier brut des ventes de jeux vidéo dans le monde, nous avons analysé les données, conçu une base relationnelle sous SQL Server, puis produit des analyses en graphiques.</p>
           </div>
         </div>
-        <div class="chips"><span class="chip" style="--cyan:#3dff9e; border-color:#3dff9e; color:#3dff9e">C4 Gérer</span></div>
+        <div class="chips"><span class="chip" style="--cyan:var(--c4); border-color:var(--c4); color:var(--c4)">C4 Gérer</span></div>
         <dl class="facts"><div><dt>Quand</dt><dd>Semestre 1, rendu le 11 janvier 2026</dd></div><div><dt>Binôme</dt><dd>François Glemarec et moi</dd></div><div><dt>Outils</dt><dd>SQL Server (SSMS) et SQLPad</dd></div><div><dt>Données</dt><dd>vgsales.csv, ventes de jeux vidéo par région et par année</dd></div></dl>
         <div class="hero-figure"><figure class="figure zoom "><span class="frame"><img src="images/sql-graph-na.webp" alt="Graphique SQLPad : évolution des ventes par genre en Amérique du Nord de 2000 à 2010" width="693" height="511"></span><figcaption><b>Un de nos graphiques SQLPad :</b> l’évolution des ventes de jeux par genre en Amérique du Nord, de 2000 à 2010.</figcaption></figure></div>
       </div>

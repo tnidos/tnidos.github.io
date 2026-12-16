@@ -2,6 +2,7 @@
 <html lang="fr">
 <head>
   <meta charset="utf-8">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('tn-theme')||'sunset'}catch(e){document.documentElement.dataset.theme='sunset'}</script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0a0614">
   <meta name="description" content="SAÉ S1.06 : découverte du métier de développeur DevOps et entretien avec un responsable du développement logiciel en systèmes embarqués.">
@@ -226,11 +227,13 @@
     @media (max-width: 900px) { .gallery, .quad { grid-template-columns: 1fr !important; } .two-col { grid-template-columns: minmax(0, 1fr); } .bars li { grid-template-columns: 110px minmax(0, 1fr) 64px; } }
     @media (max-width: 640px) { .lb-close { right: 0; top: -54px; } }
 
-    :root { --tone: #ff2bd6; }
+    :root { --tone: var(--c6); }
     .hero-logo { border-color: var(--tone); box-shadow: inset 0 0 40px color-mix(in srgb, var(--tone) 30%, transparent); background: radial-gradient(circle at 50% 45%, color-mix(in srgb, var(--tone) 22%, var(--panel-2)), var(--panel-2) 70%); }
     .hero-logo svg { width: 56%; height: 56%; color: var(--tone); filter: drop-shadow(0 0 10px var(--tone)); }
     .project-hero h1 { text-shadow: 0 0 6px #fff, 0 0 20px var(--tone), 0 0 50px var(--tone); }
   </style>
+  <link rel="stylesheet" href="theme.css">
+  <script src="theme.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#contenu">Aller au contenu</a>
@@ -251,7 +254,7 @@
             <p class="lede">Choisir un métier de l’informatique, l’étudier, puis interroger un professionnel qui l’exerce. Notre équipe a choisi le métier de développeur DevOps.</p>
           </div>
         </div>
-        <div class="chips"><span class="chip" style="--cyan:#ff2bd6; border-color:#ff2bd6; color:#ff2bd6">C6 Collaborer</span></div>
+        <div class="chips"><span class="chip" style="--cyan:var(--c6); border-color:var(--c6); color:var(--c6)">C6 Collaborer</span></div>
         <dl class="facts"><div><dt>Quand</dt><dd>Semestre 1, soutenance le 8 janvier 2026</dd></div><div><dt>Équipe</dt><dd>Un demi-groupe de TP</dd></div><div><dt>Métier</dt><dd>Développeur DevOps</dd></div><div><dt>Rendu</dt><dd>Un exposé de 20 minutes et 10 minutes de questions</dd></div></dl>
         
       </div>

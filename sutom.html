@@ -2,6 +2,7 @@
 <html lang="fr">
 <head>
   <meta charset="utf-8">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('tn-theme')||'sunset'}catch(e){document.documentElement.dataset.theme='sunset'}</script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0a0614">
   <meta name="description" content="SAÉ S1.01 SUTOM : le jeu de mots SUTOM programmé en Python dans le terminal par François Glemarec et Théo Nidos, au semestre 1 du BUT Informatique.">
@@ -17,7 +18,7 @@
       --night: #0a0614; --panel: #130b25; --panel-2: #1b1033;
       --ink: #f2ecff; --muted: #aa9ccb; --line: #2e1f52;
       --pink: #ff2bd6; --cyan: #22f0ff; --violet: #8b5cff; --volt: #f3ff3d; --green: #3dff9e;
-      --tone: #ff2bd6;
+      --tone: var(--c6);
       --red: #ff4d5e; --yellow: #ffd23d; /* les couleurs du jeu : bien placée, mal placée */
       --display: "Chakra Petch", "Bahnschrift", system-ui, sans-serif;
       --body: "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -181,6 +182,8 @@
       body::after, .site-header, .actions { display: none !important; }
     }
   </style>
+  <link rel="stylesheet" href="theme.css">
+  <script src="theme.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#contenu">Aller au contenu</a>

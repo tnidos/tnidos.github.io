@@ -2,6 +2,7 @@
 <html lang="fr">
 <head>
   <meta charset="utf-8">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('tn-theme')||'sunset'}catch(e){document.documentElement.dataset.theme='sunset'}</script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0a0614">
   <meta name="description" content="SAÉ S1.03 : installation d’un poste Debian, comptes et droits utilisateurs, et scripts Bash de gestion d’une bibliothèque.">
@@ -226,11 +227,13 @@
     @media (max-width: 900px) { .gallery, .quad { grid-template-columns: 1fr !important; } .two-col { grid-template-columns: minmax(0, 1fr); } .bars li { grid-template-columns: 110px minmax(0, 1fr) 64px; } }
     @media (max-width: 640px) { .lb-close { right: 0; top: -54px; } }
 
-    :root { --tone: #ff6b4a; }
+    :root { --tone: var(--c3); }
     .hero-logo { border-color: var(--tone); box-shadow: inset 0 0 40px color-mix(in srgb, var(--tone) 30%, transparent); background: radial-gradient(circle at 50% 45%, color-mix(in srgb, var(--tone) 22%, var(--panel-2)), var(--panel-2) 70%); }
     .hero-logo svg { width: 56%; height: 56%; color: var(--tone); filter: drop-shadow(0 0 10px var(--tone)); }
     .project-hero h1 { text-shadow: 0 0 6px #fff, 0 0 20px var(--tone), 0 0 50px var(--tone); }
   </style>
+  <link rel="stylesheet" href="theme.css">
+  <script src="theme.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#contenu">Aller au contenu</a>
@@ -251,7 +254,7 @@
             <p class="lede">Configuration d’un poste Debian avec des comptes et des droits séparés, puis une série de scripts Bash qui gèrent les emprunts d’une bibliothèque à partir de fichiers texte.</p>
           </div>
         </div>
-        <div class="chips"><span class="chip" style="--cyan:#ff6b4a; border-color:#ff6b4a; color:#ff6b4a">C3 Administrer</span></div>
+        <div class="chips"><span class="chip" style="--cyan:var(--c3); border-color:var(--c3); color:var(--c3)">C3 Administrer</span></div>
         <dl class="facts"><div><dt>Quand</dt><dd>Semestre 1, rendu le 9 janvier 2026</dd></div><div><dt>Binôme</dt><dd>François Glemarec et moi</dd></div><div><dt>Système</dt><dd>Debian, terminal et Bash</dd></div><div><dt>Scripts</dt><dd>4 scripts : demande, rend, comptemps, rappel</dd></div></dl>
         
       </div>

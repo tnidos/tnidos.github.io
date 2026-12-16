@@ -1,0 +1,101 @@
+/* Deux thèmes : « sunset » (coucher de soleil, clair, par défaut) et « neon » (le thème d'origine).
+   Les couleurs de compétence sont des variables, pour changer avec le thème. */
+:root {
+  --c1: #22f0ff; --c2: #f3ff3d; --c3: #ff6b4a; --c4: #3dff9e; --c5: #b48cff; --c6: #ff2bd6;
+}
+
+/* ---------- Bouton de changement de thème ---------- */
+.theme-toggle { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 6px 12px; border: 1.5px solid var(--line); background: transparent; color: var(--ink); font: 700 13px var(--display); letter-spacing: .05em; text-transform: uppercase; cursor: pointer; border-radius: 999px; transition: border-color .2s, background .2s; }
+.theme-toggle:hover { border-color: var(--pink); }
+.theme-toggle svg { width: 18px; height: 18px; }
+.nav-row .theme-toggle { margin-left: auto; margin-right: 8px; }
+@media (max-width: 640px) { .theme-toggle span { display: none; } .theme-toggle { padding: 6px 10px; } }
+
+/* ---------- Coucher de soleil ---------- */
+:root[data-theme="sunset"] {
+  color-scheme: light;
+  --night: #fff3ea;
+  --panel: #fffaf6;
+  --panel-2: #fde7df;
+  --ink: #2b1233;
+  --muted: #6e4d68;
+  --line: #efc6bf;
+  --pink: #d6336c;
+  --cyan: #0d7a8c;
+  --violet: #6b3fa0;
+  --volt: #d9650f;
+  --green: #1d8657;
+  --c1: #0d7a8c; --c2: #b86200; --c3: #d4431f; --c4: #1d8657; --c5: #7a4bc2; --c6: #d6336c;
+  --red: #d9342b; --yellow: #e0a000;
+}
+[data-theme="sunset"] body { background: linear-gradient(180deg, #fff3ea 0%, #ffe6dc 40%, #fbd9e4 100%) fixed; color: var(--ink); }
+[data-theme="sunset"] body::after { display: none; }
+
+/* En-tête et boutons */
+[data-theme="sunset"] .site-header { background: rgba(255, 243, 234, .88); }
+[data-theme="sunset"] .brand { color: var(--ink); }
+[data-theme="sunset"] .brand-mark { box-shadow: none; }
+[data-theme="sunset"] .button { background: rgba(255, 255, 255, .7); }
+[data-theme="sunset"] .button:hover { background: #fff; box-shadow: none; }
+[data-theme="sunset"] .button-hot { background: var(--pink); border-color: var(--pink); color: #fff; }
+[data-theme="sunset"] .button-hot:hover { background: #b8255a; color: #fff; }
+[data-theme="sunset"] .nav-links a:hover, [data-theme="sunset"] .back:hover { color: var(--pink); text-shadow: none; }
+[data-theme="sunset"] .nav-links.is-open { background: var(--night); }
+
+/* Titres : plus de lettres blanches lumineuses, mais l'encre ou un dégradé de coucher de soleil */
+[data-theme="sunset"] :is(h1, h2, h3, h4, .section-title, .slide h3, .dialog-inner h3, .id-name, .facts dd, .shot b, .figure figcaption b, .term figcaption b, .role-list b, .modules code, .tech b, .contact h2, .outro h2) { text-shadow: none; }
+[data-theme="sunset"] :is(.section-title, .slide h3, .dialog-inner h3, .id-name, .facts dd, .role-list b, .shot b, .figure figcaption b, .outro h2, table.data td:first-child, .stat h3, .comp h3) { color: var(--ink); }
+[data-theme="sunset"] .section-title::after { box-shadow: none; }
+[data-theme="sunset"] :is(.hero h1, .project-hero h1) { color: transparent; background: linear-gradient(90deg, #ff7a3d, #d6336c 50%, #6b3fa0); -webkit-background-clip: text; background-clip: text; text-shadow: none; animation: none; padding-top: .14em; margin-top: -.14em; }
+[data-theme="sunset"] .hero h1 .line2 { -webkit-text-stroke: 2px var(--violet); text-shadow: none; }
+[data-theme="sunset"] .contact h2 { color: var(--pink); box-shadow: 0 8px 30px rgba(214, 51, 108, .18); background: rgba(255, 255, 255, .5); }
+
+/* Textes qui étaient en lavande clair */
+[data-theme="sunset"] :is(.hero-lede, .lede, .prose, .slide-desc, .problem p, .bilan p, .quad ul, table.data td, .score-calc span, .role-list li, .rules li, .sae-body p, .slide-body p, .score-example, .result-list li, .contact p, .screen figcaption) { color: var(--ink); }
+[data-theme="sunset"] .term figcaption { color: var(--muted); background: var(--panel); }
+[data-theme="sunset"] .term figcaption b { color: var(--ink); }
+
+/* Cartes et panneaux : ombres douces au lieu des lueurs */
+[data-theme="sunset"] :is(.stat, .slide, .facts, .features li, .quad article, .bilan, .problem, .steps li, .table-wrap, .role-list li, .rules li, .modules li, .tech li, .score-calc li) { box-shadow: inset 0 0 0 1px var(--line), 0 6px 20px rgba(107, 63, 160, .08); }
+[data-theme="sunset"] :is(.stat, .features li, .quad article, .bilan) { box-shadow: inset 0 0 0 1px var(--line), inset 0 3px 0 var(--tone, var(--f, var(--q, var(--b, var(--pink))))), 0 6px 20px rgba(107, 63, 160, .08); }
+[data-theme="sunset"] .slide:hover, [data-theme="sunset"] .slide:focus-within { box-shadow: inset 0 0 0 1.5px var(--tone), 0 12px 30px rgba(107, 63, 160, .16); }
+[data-theme="sunset"] .stat::after, [data-theme="sunset"] .bar span.on, [data-theme="sunset"] .bars .fill { box-shadow: none; }
+[data-theme="sunset"] :is(.logo, .hero-logo) { box-shadow: inset 0 0 0 1px var(--line); }
+[data-theme="sunset"] .logo img, [data-theme="sunset"] .hero-logo img { filter: none; }
+[data-theme="sunset"] :is(.logo svg, .hero-logo svg) { filter: none; }
+[data-theme="sunset"] :is(.stat-code, .chip, .kicker, .tech b, .modules code) { text-shadow: none; }
+
+/* Accueil : carte d'identité, soleil, sol et route */
+[data-theme="sunset"] .hero .id-card { background: linear-gradient(150deg, rgba(255, 255, 255, .85), rgba(255, 232, 222, .85)); backdrop-filter: blur(8px); border-color: var(--line); box-shadow: 0 10px 30px rgba(107, 63, 160, .12); }
+[data-theme="sunset"] .id-card::before { opacity: .5; }
+[data-theme="sunset"] .id-top { border-bottom-color: var(--line); }
+[data-theme="sunset"] .hero .button:not(.button-hot) { background: rgba(255, 255, 255, .75); }
+[data-theme="sunset"] .hero-lede { text-shadow: none; }
+[data-theme="sunset"] .hero::before { background: radial-gradient(60% 50% at 50% 85%, rgba(255, 122, 61, .25), transparent 70%); }
+[data-theme="sunset"] .sun { opacity: .95; filter: drop-shadow(0 0 30px rgba(255, 122, 61, .55)); animation: none; }
+[data-theme="sunset"] .grid-floor::before { background-image: linear-gradient(rgba(214, 51, 108, .45) 1.5px, transparent 1.5px), linear-gradient(90deg, rgba(107, 63, 160, .35) 1.5px, transparent 1.5px); }
+[data-theme="sunset"] .grid-floor::after { background: linear-gradient(90deg, transparent, #ff7a3d, #d6336c, transparent); box-shadow: none; }
+[data-theme="sunset"] .road polygon { fill: #5b2a6e; fill-opacity: .85; }
+[data-theme="sunset"] .road-edge { stroke: #ffb27a; filter: none; }
+[data-theme="sunset"] .road-mid { stroke: #ffe08a; filter: none; }
+
+/* Pages de projet */
+[data-theme="sunset"] .project-hero::before { background: radial-gradient(55% 60% at 85% 10%, rgba(255, 122, 61, .22), transparent 70%), radial-gradient(45% 50% at 5% 0%, rgba(214, 51, 108, .14), transparent 70%); }
+[data-theme="sunset"] .screen { background: linear-gradient(135deg, #ff9a5c, #d6336c, #6b3fa0); }
+[data-theme="sunset"] .screen figcaption { color: #fff; }
+[data-theme="sunset"] .timeline::before, [data-theme="sunset"] .timeline li::before { box-shadow: none; }
+[data-theme="sunset"] .role-list li::before, [data-theme="sunset"] .result-list li::before { box-shadow: none; text-shadow: none; }
+[data-theme="sunset"] .problem > div + div { background: rgba(29, 134, 87, .06); }
+[data-theme="sunset"] .figure .frame { background: var(--line); }
+[data-theme="sunset"] .outro { background: radial-gradient(50% 70% at 50% 100%, rgba(255, 122, 61, .2), transparent 70%); }
+[data-theme="sunset"] .tile.n { color: var(--muted); }
+[data-theme="sunset"] .score-calc .base b { color: var(--ink); }
+/* Le schéma réseau était posé dans une fenêtre sombre : en clair, il passe sur un panneau clair */
+[data-theme="sunset"] .hero-term:has(.net) { background: var(--panel); box-shadow: inset 0 0 0 1px var(--line); }
+[data-theme="sunset"] .net .nl { fill: var(--ink); }
+[data-theme="sunset"] .net .n.s { fill: #fff; }
+[data-theme="sunset"] .net .l { stroke: #b9a0c9; }
+[data-theme="sunset"] .net .lt { fill: var(--volt); }
+
+/* Fenêtres (détail d'une SAÉ, images agrandies) */
+[data-theme="sunset"] .sae-dialog::backdrop, [data-theme="sunset"] .lightbox::backdrop { background: rgba(60, 20, 60, .55); }

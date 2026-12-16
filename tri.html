@@ -2,6 +2,7 @@
 <html lang="fr">
 <head>
   <meta charset="utf-8">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('tn-theme')||'sunset'}catch(e){document.documentElement.dataset.theme='sunset'}</script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0a0614">
   <meta name="description" content="SAÉ S1.02 : application Python qui compare le tri à bulles, le tri par insertion et le tri fusion en temps et en mémoire.">
@@ -226,11 +227,13 @@
     @media (max-width: 900px) { .gallery, .quad { grid-template-columns: 1fr !important; } .two-col { grid-template-columns: minmax(0, 1fr); } .bars li { grid-template-columns: 110px minmax(0, 1fr) 64px; } }
     @media (max-width: 640px) { .lb-close { right: 0; top: -54px; } }
 
-    :root { --tone: #f3ff3d; }
+    :root { --tone: var(--c2); }
     .hero-logo { border-color: var(--tone); box-shadow: inset 0 0 40px color-mix(in srgb, var(--tone) 30%, transparent); background: radial-gradient(circle at 50% 45%, color-mix(in srgb, var(--tone) 22%, var(--panel-2)), var(--panel-2) 70%); }
     .hero-logo svg { width: 56%; height: 56%; color: var(--tone); filter: drop-shadow(0 0 10px var(--tone)); }
     .project-hero h1 { text-shadow: 0 0 6px #fff, 0 0 20px var(--tone), 0 0 50px var(--tone); }
   </style>
+  <link rel="stylesheet" href="theme.css">
+  <script src="theme.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#contenu">Aller au contenu</a>
@@ -251,7 +254,7 @@
             <p class="lede">Une application Python qui compare trois algorithmes de tri, le tri à bulles, le tri par insertion et le tri fusion, en temps d’exécution et en mémoire.</p>
           </div>
         </div>
-        <div class="chips"><span class="chip" style="--cyan:#f3ff3d; border-color:#f3ff3d; color:#f3ff3d">C2 Optimiser</span></div>
+        <div class="chips"><span class="chip" style="--cyan:var(--c2); border-color:var(--c2); color:var(--c2)">C2 Optimiser</span></div>
         <dl class="facts"><div><dt>Quand</dt><dd>Semestre 1, rendu le 9 janvier 2026</dd></div><div><dt>Équipe</dt><dd>En binôme</dd></div><div><dt>Langage</dt><dd>Python et Matplotlib</dd></div><div><dt>Données</dt><dd>Un fichier CSV d’environ un million de lignes</dd></div></dl>
         <div class="hero-figure"><figure class="figure zoom "><span class="frame"><img src="images/tri-graphique.webp" alt="Graphiques de comparaison des trois tris : temps d’exécution et mémoire selon la taille de la liste" width="1400" height="682"></span><figcaption><b>Nos mesures.</b> En haut le temps d’exécution, en bas la mémoire utilisée, selon la taille de la liste triée.</figcaption></figure></div>
       </div>

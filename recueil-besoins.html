@@ -2,6 +2,7 @@
 <html lang="fr">
 <head>
   <meta charset="utf-8">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('tn-theme')||'sunset'}catch(e){document.documentElement.dataset.theme='sunset'}</script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0a0614">
   <meta name="description" content="SAÉ S1.05 : dossier de recueil des besoins pour une application de prêt de matériel à l’IUT, avec objectifs SMART et priorisation MoSCoW.">
@@ -226,11 +227,13 @@
     @media (max-width: 900px) { .gallery, .quad { grid-template-columns: 1fr !important; } .two-col { grid-template-columns: minmax(0, 1fr); } .bars li { grid-template-columns: 110px minmax(0, 1fr) 64px; } }
     @media (max-width: 640px) { .lb-close { right: 0; top: -54px; } }
 
-    :root { --tone: #b48cff; }
+    :root { --tone: var(--c5); }
     .hero-logo { border-color: var(--tone); box-shadow: inset 0 0 40px color-mix(in srgb, var(--tone) 30%, transparent); background: radial-gradient(circle at 50% 45%, color-mix(in srgb, var(--tone) 22%, var(--panel-2)), var(--panel-2) 70%); }
     .hero-logo svg { width: 56%; height: 56%; color: var(--tone); filter: drop-shadow(0 0 10px var(--tone)); }
     .project-hero h1 { text-shadow: 0 0 6px #fff, 0 0 20px var(--tone), 0 0 50px var(--tone); }
   </style>
+  <link rel="stylesheet" href="theme.css">
+  <script src="theme.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#contenu">Aller au contenu</a>
@@ -251,7 +254,7 @@
             <p class="lede">Le dossier de recueil des besoins d’une future application web de prêt de matériel à l’IUT : ordinateurs, casques, appareils photo, tablettes… Il devait servir de base au cahier des charges de la DSI.</p>
           </div>
         </div>
-        <div class="chips"><span class="chip" style="--cyan:#b48cff; border-color:#b48cff; color:#b48cff">C5 Conduire</span></div>
+        <div class="chips"><span class="chip" style="--cyan:var(--c5); border-color:var(--c5); color:var(--c5)">C5 Conduire</span></div>
         <dl class="facts"><div><dt>Quand</dt><dd>Semestre 1, début janvier 2026</dd></div><div><dt>Binôme</dt><dd>François Glemarec et moi</dd></div><div><dt>Sujet</dt><dd>Les prêts de matériel de l’IUT</dd></div><div><dt>Rendu</dt><dd>Un dossier et une soutenance de 15 à 20 minutes</dd></div></dl>
         
       </div>
