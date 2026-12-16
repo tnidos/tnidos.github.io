@@ -1,0 +1,123 @@
+/* Import d'une police pro et lisible */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f1f5f9; /* Gris bleu très léger pour le fond */
+    color: #334155;
+}
+
+/* --- HEADER DYNAMIQUE --- */
+header {
+    background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%); /* Dégradé bleu pro */
+    color: white;
+    padding: 50px 20px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    margin: 0 0 25px 0;
+    font-size: 2.2rem;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+
+/* --- NAVIGATION --- */
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+nav ul li a {
+    background: rgba(255, 255, 255, 0.15); /* Boutons translucides */
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 10px 22px;
+    border-radius: 8px;
+    transition: 0.3s;
+    backdrop-filter: blur(5px); /* Effet moderne vitré */
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+nav ul li a:hover {
+    background: #f59e0b; /* Orange/Or pour le contraste au survol */
+    border-color: #f59e0b;
+    transform: translateY(-2px);
+}
+
+/* --- ZONE DE CONTENU --- */
+main {
+    max-width: 900px;
+    margin: -30px auto 50px auto; /* On fait remonter un peu le contenu sur le header */
+    padding: 40px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+h2 {
+    color: #1e3a8a;
+    font-size: 1.6rem;
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+h2::before {
+    content: '';
+    width: 6px;
+    height: 24px;
+    background: #f59e0b; /* Rappel de la couleur d'accentuation */
+    border-radius: 3px;
+}
+
+/* --- LISTES ET CARTES --- */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+main ul li {
+    background: #ffffff;
+    margin-bottom: 12px;
+    padding: 18px 24px;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+    transition: 0.2s;
+}
+
+main ul li:hover {
+    border-color: #3b82f6;
+    background: #f8fafc;
+}
+
+/* --- CITATION MAIRE --- */
+blockquote {
+    background: #eff6ff;
+    border-left: 5px solid #3b82f6;
+    margin: 40px 0;
+    padding: 25px;
+    border-radius: 0 12px 12px 0;
+    font-style: italic;
+    color: #1e40af;
+}
+
+/* --- INFOS PRATIQUES --- */
+main p {
+    font-size: 1.05rem;
+    padding: 10px 0;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+main p strong {
+    color: #1e3a8a;
+    font-weight: 700;
+}

@@ -171,6 +171,7 @@
     .sae-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 20px; margin-bottom: 22px; }
     .sae-hint { margin: 0; color: var(--muted); font: 500 16px var(--display); letter-spacing: .03em; }
     .sae-hint b { color: var(--cyan); }
+    .slide-body img { display: block; width: 100%; height: auto; background: #fff; }
     .arrows { display: flex; gap: 8px; flex: none; }
     .arrow { display: grid; place-items: center; width: 44px; height: 44px; border: 1.5px solid var(--pink); background: transparent; color: var(--pink); cursor: pointer; clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 10px 100%, 0 calc(100% - 10px)); }
     .arrow:hover:not(:disabled) { background: rgba(255,43,214,.15); }
@@ -329,7 +330,7 @@
             <div><dt>Année</dt><dd>2e année</dd></div>
             <div><dt>Établissement</dt><dd>IUT du Limousin</dd></div>
             <div><dt>Ville</dt><dd>Limoges</dd></div>
-            <div><dt>SAÉ présentées</dt><dd>6</dd></div>
+            <div><dt>SAÉ présentées</dt><dd>10</dd></div>
           </dl>
           <div class="id-status">En formation</div>
         </aside>
@@ -344,37 +345,37 @@
             <div class="stat-head"><span class="stat-code">C1</span><h3>Réaliser</h3></div>
             <p class="stat-full">Réaliser un développement d’application</p>
             <p class="stat-indicator">Concevoir, coder et tester une application.</p>
-            <p class="proof">Preuves : <a href="latice.html">SAÉ Latice</a> et <a href="sutom.html">SAÉ SUTOM</a></p>
+            <p class="proof">Preuves : <a href="sutom.html">SAÉ SUTOM</a> et <a href="latice.html">SAÉ Latice</a></p>
           </li>
           <li class="stat c2" data-comp="c2">
             <div class="stat-head"><span class="stat-code">C2</span><h3>Optimiser</h3></div>
             <p class="stat-full">Optimiser des applications</p>
             <p class="stat-indicator">Mettre en œuvre des algorithmes et comparer leurs performances.</p>
-            <p class="proof">Preuve : <a href="#sae-tri" data-go="2">Algorithmes de tri</a></p>
+            <p class="proof">Preuves : <a href="tri.html">Comparaison de tris</a></p>
           </li>
           <li class="stat c3" data-comp="c3">
             <div class="stat-head"><span class="stat-code">C3</span><h3>Administrer</h3></div>
             <p class="stat-full">Administrer des systèmes informatiques</p>
             <p class="stat-indicator">Prendre en main un environnement Linux, utiliser ses commandes et automatiser des tâches.</p>
-            <p class="proof">Preuve : <a href="#sae-debian" data-go="3">SAÉ Debian</a></p>
+            <p class="proof">Preuves : <a href="debian.html">SAÉ Debian</a> et <a href="reseau.html">Réseau d’entreprise</a></p>
           </li>
           <li class="stat c4" data-comp="c4">
             <div class="stat-head"><span class="stat-code">C4</span><h3>Gérer</h3></div>
             <p class="stat-full">Gérer des données de l’information</p>
             <p class="stat-indicator">Modéliser une base de données, écrire des requêtes et exploiter les résultats.</p>
-            <p class="proof">Preuve : <a href="#sae-bdd" data-go="4">Bases de données</a></p>
+            <p class="proof">Preuves : <a href="base-de-donnees.html">Base de données</a> et <a href="#sae-commerce" data-go="8">Base d’un site marchand</a></p>
           </li>
           <li class="stat c5" data-comp="c5">
             <div class="stat-head"><span class="stat-code">C5</span><h3>Conduire</h3></div>
             <p class="stat-full">Conduire un projet</p>
             <p class="stat-indicator">Planifier les étapes, répartir les tâches et suivre l’avancement.</p>
-            <p class="proof">Preuve : <a href="#sae-projet" data-go="5">Gestion de projet</a></p>
+            <p class="proof">Preuves : <a href="recueil-besoins.html">Recueil des besoins</a> et <a href="salon-associations.html">Salon des associations</a></p>
           </li>
           <li class="stat c6" data-comp="c6">
             <div class="stat-head"><span class="stat-code">C6</span><h3>Collaborer</h3></div>
             <p class="stat-full">Travailler dans une équipe informatique</p>
             <p class="stat-indicator">Travailler en équipe, communiquer et contribuer à un objectif commun.</p>
-            <p class="proof">Preuve : <a href="#sae-projet" data-go="5">Gestion de projet</a></p>
+            <p class="proof">Preuves : <a href="metier.html">Le métier de DevOps</a> et <a href="latice.html">SAÉ Latice</a></p>
           </li>
         </ul>
         <ul class="scale" aria-label="Échelle des niveaux">
@@ -390,7 +391,7 @@
       <div class="wrap">
         <h2 class="section-title" id="sae-title">Mes SAÉ</h2>
         <div class="sae-toolbar">
-          <p class="sae-hint"><b>6 SAÉ</b>, clique sur une carte pour voir le détail</p>
+          <p class="sae-hint"><b>10 SAÉ</b>, des semestres 1 et 2. Clique sur une carte pour voir le détail</p>
           <div class="arrows">
             <button class="arrow" type="button" id="prev" aria-label="SAÉ précédente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square"><path d="M15 5l-7 7 7 7"/></svg></button>
             <button class="arrow" type="button" id="next" aria-label="SAÉ suivante"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square"><path d="M9 5l7 7-7 7"/></svg></button>
@@ -399,25 +400,9 @@
       </div>
 
       <ul class="track" id="track" tabindex="0" aria-label="Mes SAÉ, défilement horizontal">
-        <li class="slide c1" id="sae-latice" data-page="latice.html">
-          <div class="slide-side">
-            <span class="slide-count"><b>01</b> / 06</span>
-            <div class="logo"><img src="images/latice-logo.webp" alt="Logo de la SAÉ Latice" width="240" height="240"></div>
-            <div class="chips"><span class="chip">C1 Réaliser</span></div>
-          </div>
-          <div>
-            <h3>SAÉ Latice</h3>
-            <p class="slide-desc">Version informatique du jeu de société Latice, en Java et JavaFX, réalisée à trois au semestre 2.</p>
-            <ul class="tags"><li>Java</li><li>JavaFX</li><li>JUnit</li><li>Travail en groupe</li></ul>
-            <div class="slide-body">
-              <div><h4>Démarche</h4><p>J’ai modélisé et implémenté la structure en Java, organisé le code en composants et développé les fonctionnalités principales. J’ai ensuite testé l’application et corrigé les anomalies rencontrées.</p></div>
-              <div><h4>Ce que j’en retiens</h4><p>Cette SAÉ m’a fait progresser dans l’organisation du code, l’implémentation de structures de données et la démarche de test et de débogage.</p></div>
-            </div>
-          </div>
-        </li>
         <li class="slide c6" id="sae-sutom" data-page="sutom.html">
           <div class="slide-side">
-            <span class="slide-count"><b>02</b> / 06</span>
+            <span class="slide-count"><b>01</b> / 10 · S1.01</span>
             <div class="logo"><img class="is-square" src="images/sutom-logo.webp" alt="Logo de la SAÉ SUTOM" width="240" height="240"></div>
             <div class="chips"><span class="chip c1">C1 Réaliser</span></div>
           </div>
@@ -426,72 +411,152 @@
             <p class="slide-desc">Le jeu de mots SUTOM en Python, dans le terminal, réalisé en binôme au semestre 1.</p>
             <ul class="tags"><li>Python</li><li>Terminal</li><li>Binôme</li></ul>
             <div class="slide-body">
-              <div><h4>Démarche</h4><p>J’ai développé en Python une version du jeu SUTOM en organisant la logique nécessaire au déroulement d’une partie.</p></div>
-              <div><h4>Ce que j’en retiens</h4><p>Cette SAÉ m’a permis de pratiquer Python et de structurer un programme autour d’une expérience de jeu interactive.</p></div>
+              <div><h4>Le projet</h4><p>Deviner un mot mystère en six essais, avec les lettres bien placées en rouge et les mal placées en jaune.</p></div>
+              <div><h4>En bref</h4><p>Deux modes de jeu, trois niveaux, un dictionnaire d’environ 379 000 mots et des scores sauvegardés.</p></div>
             </div>
           </div>
         </li>
-        <li class="slide c2" id="sae-tri">
+        <li class="slide c2" id="sae-tri" data-page="tri.html">
           <div class="slide-side">
-            <span class="slide-count"><b>03</b> / 06</span>
-            <div class="logo" aria-hidden="true"><svg viewBox="0 0 64 64" fill="currentColor"><rect x="6" y="44" width="8" height="12" opacity=".55"/><rect x="18" y="36" width="8" height="20" opacity=".65"/><rect x="30" y="26" width="8" height="30" opacity=".8"/><rect x="42" y="16" width="8" height="40"/><rect x="54" y="6" width="6" height="50" opacity=".9"/><path d="M8 34C12 18 26 8 42 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M38 3l6 5-6 5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-            <div class="chips"><span class="chip">C2 Optimiser</span></div>
+            <span class="slide-count"><b>02</b> / 10 · S1.02</span>
+            <div class="logo" aria-hidden="true"><svg viewBox="0 0 64 64" fill="currentColor"><rect x="6" y="44" width="8" height="12" opacity=".55"/><rect x="18" y="36" width="8" height="20" opacity=".65"/><rect x="30" y="26" width="8" height="30" opacity=".8"/><rect x="42" y="16" width="8" height="40"/><rect x="54" y="6" width="6" height="50" opacity=".9"/></svg></div>
+            <div class="chips"><span class="chip c2">C2 Optimiser</span></div>
           </div>
           <div>
-            <h3>Algorithmes de tri</h3>
-            <p class="slide-desc">Implémentation et comparaison de plusieurs algorithmes de tri en Python, avec une analyse de leur complexité.</p>
-            <ul class="tags"><li>Python</li><li>Algorithmes</li><li>Structures de données</li><li>Complexité</li></ul>
+            <h3>Comparaison de tris</h3>
+            <p class="slide-desc">Le tri à bulles, le tri par insertion et le tri fusion comparés en temps et en mémoire.</p>
+            <ul class="tags"><li>Python</li><li>Matplotlib</li><li>Algorithmes</li></ul>
             <div class="slide-body">
-              <div><h4>Démarche</h4><p>J’ai programmé plusieurs méthodes de tri, puis les ai testées sur différents jeux de données et comparé leurs résultats. J’ai également étudié la complexité algorithmique pour mettre en perspective le comportement observé.</p></div>
-              <div><h4>Ce que j’en retiens</h4><p>J’ai appris à comparer des solutions et à expliquer pourquoi le choix d’un algorithme peut influencer les performances d’un programme.</p></div>
+              <div><h4>Le projet</h4><p>Une application qui trie un jeu de données d’environ un million de lignes et mesure chaque tri.</p></div>
+              <div><h4>En bref</h4><p>Le tri fusion est de loin le plus rapide, mais c’est aussi celui qui utilise le plus de mémoire.</p></div>
             </div>
           </div>
         </li>
-        <li class="slide c3" id="sae-debian">
+        <li class="slide c3" id="sae-debian" data-page="debian.html">
           <div class="slide-side">
-            <span class="slide-count"><b>04</b> / 06</span>
-            <div class="logo" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="56" height="48" rx="4"/><path d="M4 18h56"/><circle cx="11" cy="13" r="1" fill="currentColor"/><circle cx="17" cy="13" r="1" fill="currentColor"/><path d="M14 30l8 6-8 6"/><path d="M28 43h14"/></svg></div>
-            <div class="chips"><span class="chip">C3 Administrer</span></div>
+            <span class="slide-count"><b>03</b> / 10 · S1.03</span>
+            <div class="logo" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="56" height="48" rx="4"/><path d="M4 18h56"/><path d="M14 30l8 6-8 6"/><path d="M28 43h14"/></svg></div>
+            <div class="chips"><span class="chip c3">C3 Administrer</span></div>
           </div>
           <div>
             <h3>SAÉ Debian</h3>
-            <p class="slide-desc">Prise en main d’un environnement Linux, des commandes système et de l’automatisation avec Bash.</p>
-            <ul class="tags"><li>Debian</li><li>Linux</li><li>Terminal</li><li>Bash</li></ul>
+            <p class="slide-desc">Comptes et droits sous Debian, puis des scripts Bash qui gèrent une bibliothèque.</p>
+            <ul class="tags"><li>Debian</li><li>Bash</li><li>Droits</li></ul>
             <div class="slide-body">
-              <div><h4>Démarche</h4><p>J’ai utilisé le terminal Debian pour naviguer dans le système de fichiers, manipuler les fichiers et répertoires, exécuter des commandes système et écrire des scripts Bash afin d’automatiser certaines opérations.</p></div>
-              <div><h4>Ce que j’en retiens</h4><p>J’ai gagné en autonomie dans l’environnement Linux et découvert comment le scripting peut simplifier des tâches répétitives.</p></div>
+              <div><h4>Le projet</h4><p>Un compte par année d’étude, chacun limité à son dossier avec chmod 700.</p></div>
+              <div><h4>En bref</h4><p>Quatre scripts Bash pour les emprunts, les retours et les rappels de retard.</p></div>
             </div>
           </div>
         </li>
-        <li class="slide c4" id="sae-bdd">
+        <li class="slide c4" id="sae-sql" data-page="base-de-donnees.html">
           <div class="slide-side">
-            <span class="slide-count"><b>05</b> / 06</span>
-            <div class="logo" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"><ellipse cx="32" cy="12" rx="22" ry="7"/><path d="M10 12v40c0 3.9 9.8 7 22 7s22-3.1 22-7V12"/><path d="M10 25c0 3.9 9.8 7 22 7s22-3.1 22-7"/><path d="M10 38c0 3.9 9.8 7 22 7s22-3.1 22-7"/></svg></div>
-            <div class="chips"><span class="chip">C4 Gérer</span></div>
+            <span class="slide-count"><b>04</b> / 10 · S1.04</span>
+            <div class="logo" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="32" cy="12" rx="22" ry="7"/><path d="M10 12v40c0 3.9 9.8 7 22 7s22-3.1 22-7V12"/><path d="M10 25c0 3.9 9.8 7 22 7s22-3.1 22-7"/><path d="M10 38c0 3.9 9.8 7 22 7s22-3.1 22-7"/></svg></div>
+            <div class="chips"><span class="chip c4">C4 Gérer</span></div>
           </div>
           <div>
-            <h3>Bases de données</h3>
-            <p class="slide-desc">Conception et exploitation d’une base relationnelle avec SQL et MySQL.</p>
-            <ul class="tags"><li>SQL</li><li>MySQL</li><li>Modélisation</li><li>Jointures</li></ul>
+            <h3>Base de données</h3>
+            <p class="slide-desc">Les ventes de jeux vidéo dans le monde : analyse, modèle relationnel et graphiques.</p>
+            <ul class="tags"><li>SQL Server</li><li>SQLPad</li><li>Modélisation</li></ul>
             <div class="slide-body">
-              <div><h4>Démarche</h4><p>J’ai modélisé les données, créé les tables et leurs relations, puis écrit des requêtes SQL pour insérer, modifier, supprimer et consulter les données, notamment à l’aide de jointures.</p></div>
-              <div><h4>Ce que j’en retiens</h4><p>Cette SAÉ m’a permis de mieux comprendre le cycle de conception d’une base relationnelle et l’importance d’une structure cohérente pour exploiter les données.</p></div>
+              <div><h4>Le projet</h4><p>Un fichier brut analysé, puis réorganisé en cinq tables reliées entre elles.</p></div>
+              <div><h4>En bref</h4><p>Des requêtes d’analyse transformées en graphiques avec SQLPad.</p></div>
             </div>
           </div>
         </li>
-        <li class="slide c5" id="sae-projet">
+        <li class="slide c5" id="sae-besoins" data-page="recueil-besoins.html">
           <div class="slide-side">
-            <span class="slide-count"><b>06</b> / 06</span>
-            <div class="logo" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M6 6v52h52" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" opacity=".6"/><rect x="12" y="12" width="22" height="7" fill="var(--c5)"/><rect x="24" y="24" width="20" height="7" fill="var(--c6)"/><rect x="18" y="36" width="26" height="7" fill="var(--c5)"/><rect x="38" y="48" width="18" height="7" fill="var(--c6)"/></svg></div>
-            <div class="chips"><span class="chip c5">C5 Conduire</span><span class="chip c6">C6 Collaborer</span></div>
+            <span class="slide-count"><b>05</b> / 10 · S1.05</span>
+            <div class="logo" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="8" width="40" height="50" rx="4"/><path d="M24 8V4h16v4"/><path d="M20 24l4 4 8-8"/><path d="M36 26h10"/><path d="M20 40l4 4 8-8"/><path d="M36 42h10"/></svg></div>
+            <div class="chips"><span class="chip c5">C5 Conduire</span></div>
           </div>
           <div>
-            <h3>Gestion de projet</h3>
-            <p class="slide-desc">Organisation du travail d’équipe, répartition des tâches et planification avec un diagramme de Gantt.</p>
-            <ul class="tags"><li>Planification</li><li>Gantt</li><li>Suivi</li><li>Équipe</li></ul>
+            <h3>Recueil des besoins</h3>
+            <p class="slide-desc">Les besoins d’une application de prêt de matériel à l’IUT, avant son développement.</p>
+            <ul class="tags"><li>Analyse</li><li>SMART</li><li>MoSCoW</li></ul>
             <div class="slide-body">
-              <div><h4>Démarche</h4><p>Avec l’équipe, j’ai contribué à découper le projet en tâches, répartir le travail et planifier les étapes avec un diagramme de Gantt. Nous avons utilisé ce planning pour suivre l’avancement.</p></div>
-              <div><h4>Ce que j’en retiens</h4><p>Cette expérience m’a appris à mieux coordonner le travail, communiquer avec l’équipe et repérer les points qui peuvent ralentir un projet.</p></div>
+              <div><h4>Le projet</h4><p>Parties prenantes, besoins, objectifs et exigences de la future application.</p></div>
+              <div><h4>En bref</h4><p>Des exigences classées par priorité avec la méthode MoSCoW.</p></div>
+            </div>
+          </div>
+        </li>
+        <li class="slide c6" id="sae-metier" data-page="metier.html">
+          <div class="slide-side">
+            <span class="slide-count"><b>06</b> / 10 · S1.06</span>
+            <div class="logo" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="20" r="9"/><path d="M8 54c0-10 7-17 16-17s16 7 16 17"/><path d="M42 14h16v12H48l-6 5z"/></svg></div>
+            <div class="chips"><span class="chip c6">C6 Collaborer</span></div>
+          </div>
+          <div>
+            <h3>Le métier de DevOps</h3>
+            <p class="slide-desc">Découverte du métier de DevOps et entretien avec un professionnel des systèmes embarqués.</p>
+            <ul class="tags"><li>Entretien</li><li>Métier</li><li>Exposé</li></ul>
+            <div class="slide-body">
+              <div><h4>Le projet</h4><p>Des recherches sur le métier, puis un entretien avec un responsable du développement logiciel.</p></div>
+              <div><h4>En bref</h4><p>Un exposé de 20 minutes présenté par toute l’équipe.</p></div>
+            </div>
+          </div>
+        </li>
+        <li class="slide c1" id="sae-latice" data-page="latice.html">
+          <div class="slide-side">
+            <span class="slide-count"><b>07</b> / 10 · S2.01, S2.02, S2.06</span>
+            <div class="logo"><img src="images/latice-logo.webp" alt="Logo de la SAÉ Latice" width="240" height="240"></div>
+            <div class="chips"><span class="chip c1">C1 Réaliser</span><span class="chip c6">C6 Collaborer</span></div>
+          </div>
+          <div>
+            <h3>SAÉ Latice</h3>
+            <p class="slide-desc">Le jeu de société Latice en Java et JavaFX, réalisé à trois au semestre 2.</p>
+            <ul class="tags"><li>Java</li><li>JavaFX</li><li>JUnit</li></ul>
+            <div class="slide-body">
+              <div><h4>Le projet</h4><p>Une version jouable à deux, avec plateau, pioche, points, animations et sons.</p></div>
+              <div><h4>En bref</h4><p>J’ai notamment codé l’arbitre du jeu (la classe Referee), les tests JUnit, les animations et les sons.</p></div>
+            </div>
+          </div>
+        </li>
+        <li class="slide c3" id="sae-reseau" data-page="reseau.html">
+          <div class="slide-side">
+            <span class="slide-count"><b>08</b> / 10 · S2.03</span>
+            <div class="logo" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><rect x="24" y="4" width="16" height="12" rx="2"/><rect x="4" y="46" width="16" height="12" rx="2"/><rect x="24" y="46" width="16" height="12" rx="2"/><rect x="44" y="46" width="16" height="12" rx="2"/><path d="M32 16v14M12 46V34h40v12M32 30v16"/></svg></div>
+            <div class="chips"><span class="chip c3">C3 Administrer</span></div>
+          </div>
+          <div>
+            <h3>Réseau d’entreprise</h3>
+            <p class="slide-desc">Un réseau virtuel en trois zones, avec routage, DHCP, serveur web et SSH.</p>
+            <ul class="tags"><li>Réseau</li><li>Linux</li><li>Wireshark</li></ul>
+            <div class="slide-body">
+              <div><h4>Le projet</h4><p>Un plan d’adressage, cinq routeurs et huit machines configurées.</p></div>
+              <div><h4>En bref</h4><p>Des services réseau testés de bout en bout, jusqu’à une capture Wireshark.</p></div>
+            </div>
+          </div>
+        </li>
+        <li class="slide c4" id="sae-commerce">
+          <div class="slide-side">
+            <span class="slide-count"><b>09</b> / 10 · S2.04</span>
+            <div class="logo" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h8l6 32h32l6-22H16"/><circle cx="24" cy="52" r="4"/><circle cx="46" cy="52" r="4"/></svg></div>
+            <div class="chips"><span class="chip c4">C4 Gérer</span></div>
+          </div>
+          <div>
+            <h3>Base d’un site marchand</h3>
+            <p class="slide-desc">La modélisation de la base de données d’un site de commerce en ligne.</p>
+            <ul class="tags"><li>Modélisation</li><li>UML</li><li>Git</li></ul>
+            <div class="slide-body">
+              <div><h4>Le projet</h4><p>Un diagramme de la base : produits, commandes, clients, adresses et avis.</p></div>
+              <div><h4>Le diagramme</h4><img src="images/commerce-uml.webp" alt="Diagramme de la base de données du site de commerce en ligne" width="1041" height="580" loading="lazy"></div>
+            </div>
+          </div>
+        </li>
+        <li class="slide c5" id="sae-salon" data-page="salon-associations.html">
+          <div class="slide-side">
+            <span class="slide-count"><b>10</b> / 10 · S2.05</span>
+            <div class="logo" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="56" height="48" rx="4"/><path d="M4 22h56M18 4v12M46 4v12"/><path d="M12 32h18M20 42h22M30 50h18"/></svg></div>
+            <div class="chips"><span class="chip c5">C5 Conduire</span></div>
+          </div>
+          <div>
+            <h3>Le salon des associations</h3>
+            <p class="slide-desc">La conduite du projet d’un forum de 200 associations, avec Gantt, budget et mini-site.</p>
+            <ul class="tags"><li>Gestion de projet</li><li>Gantt</li><li>HTML et CSS</li></ul>
+            <div class="slide-body">
+              <div><h4>Le projet</h4><p>SWOT, objectifs SMART, Gantt, budget, risques et organisation de l’équipe.</p></div>
+              <div><h4>En bref</h4><p>Un mini-site web en HTML et CSS pour présenter l’événement.</p></div>
             </div>
           </div>
         </li>
